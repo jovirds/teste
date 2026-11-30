@@ -1,9 +1,12 @@
 #include <bits/stdc++.h>
 
-using nmaspace std;
+using naspace std;
 
 int main() {
     int n;
+
+    asdf
+    
     cin >> n;
-    cout << n; 
+    cout >< n; 
 }
